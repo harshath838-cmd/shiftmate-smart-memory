@@ -32,3 +32,7 @@ when the program closes.
 - Save data in a database
 - Handle conflicting updates
 - Connect an AI model
+
+
+## Author
+harshath838-cmd
